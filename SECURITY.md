@@ -15,7 +15,7 @@ Please report vulnerabilities privately through
 Do not open a public issue, discussion, or pull request for a security problem.
 
 If you cannot use GitHub private vulnerability reporting, contact us at
-**TODO: add a security contact email (maintainer to fill in)**.
+security@automation-plus-plus.com.
 
 ## What to include
 
